@@ -3,7 +3,7 @@
 
 Synced automatically by SolveBase.
 
-**Total solved: 60**
+**Total solved: 61**
 
 ## Codeforces
 
@@ -49,7 +49,7 @@ Solutions from the CSES Problem Set, organized by section.
 
 Solutions organized by difficulty rating.
 
-**Solved: 42**
+**Solved: 43**
 
 | Difficulty | Solved |
 | --- | --- |
@@ -58,7 +58,7 @@ Solutions organized by difficulty rating.
 | [400](./codechef/400) | 6 |
 | [500](./codechef/500) | 3 |
 | [600](./codechef/600) | 2 |
-| [Unrated](./codechef/Unrated) | 26 |
+| [Unrated](./codechef/Unrated) | 27 |
 
 
 ## GeeksforGeeks
